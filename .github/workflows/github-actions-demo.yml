@@ -1,0 +1,8 @@
+name: Github Actions Demo
+on: push
+jobs:
+  demo-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 打印测试信息
+        run: echo "Hello GitHub Actions"
